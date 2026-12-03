@@ -27,13 +27,28 @@
                 <textarea id="test-area" name="textarea" rows="6" placeholder="The clock starts when you start typing."></textarea>
             </div><!-- .test-wrapper -->
 
+
+            <!-- Live typing statistics, updated by JavaScript. -->
+            <div class="metrics">
+                <span>WPM: <strong id="wpm">0</strong></span>
+                <span>Errors: <strong id="errors">0</strong></span>
+            </div>
+
+
             <div class="meta">
                 <section id="clock">
                     <div class="timer">00:00:00</div>
                 </section>
 
-                <button id="reset">Start over</button>
+                <button id="reset" onclick="reset()">Start over</button>
             </div><!-- .meta -->
+
+            <!-- JavaScript fills this list with the three fastest completed tests. -->
+            <section class="scores">
+                <h2>Top Three Fastest Scores</h2>
+                <ol id="score-list"></ol>
+            </section>
+
         </section><!-- .test-area -->
     </main>
 

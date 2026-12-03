@@ -186,3 +186,20 @@ body {
     color: white;
     background-color: #E95D0F;
 }
+
+/* Keep the typing statistics side by side with space between them. */
+.metrics {
+    display: flex;
+    gap: 2em;
+    margin-top: 1em;
+}
+
+/* Separate the saved scores from the current test. */
+.scores {
+    margin-top: 2em;
+    border-top: 1px solid #ccc;
+}
+
+.scores li {
+    margin-bottom: 0.5em;
+}
